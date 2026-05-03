@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-02T18:21:18 IST" name="Suite" finished-at="2026-05-02T18:22:42 IST" duration-ms="83721">
+    <groups>
+    </groups>
+    <test started-at="2026-05-02T18:21:18 IST" name="Test" finished-at="2026-05-02T18:22:42 IST" duration-ms="83721">
+      <class name="testpackageautomation.Cart_Test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackageautomation.Cart_Test@279fedbd]" started-at="2026-05-02T18:22:27 IST" name="setup" finished-at="2026-05-02T18:22:31 IST" duration-ms="3690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpackageautomation.Cart_Test@279fedbd]" started-at="2026-05-02T18:22:31 IST" name="mthd" finished-at="2026-05-02T18:22:31 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpackageautomation.Cart_Test.cartTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="cartTest()[pri:1, instance:testpackageautomation.Cart_Test@279fedbd]" started-at="2026-05-02T18:22:31 IST" name="cartTest" finished-at="2026-05-02T18:22:41 IST" duration-ms="9814" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpackageautomation.Cart_Test@279fedbd]" started-at="2026-05-02T18:22:41 IST" name="tearDown" finished-at="2026-05-02T18:22:42 IST" duration-ms="656" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:testpackageautomation.Cart_Test@279fedbd]" started-at="2026-05-02T18:22:41 IST" name="aftmthd" finished-at="2026-05-02T18:22:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cartTest status=SUCCESS method=Cart_Test.cartTest()[pri:1, instance:testpackageautomation.Cart_Test@279fedbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+      </class> <!-- testpackageautomation.Cart_Test -->
+      <class name="testpackageautomation.Home_test">
+        <test-method is-config="true" signature="reportsetup()[pri:0, instance:testpackageautomation.Home_test@fbd1f6]" started-at="2026-05-02T18:21:18 IST" name="reportsetup" finished-at="2026-05-02T18:21:18 IST" duration-ms="231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportsetup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackageautomation.Home_test@fbd1f6]" started-at="2026-05-02T18:21:18 IST" name="setup" finished-at="2026-05-02T18:21:22 IST" duration-ms="4127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpackageautomation.Home_test@fbd1f6]" started-at="2026-05-02T18:21:22 IST" name="mthd" finished-at="2026-05-02T18:21:22 IST" duration-ms="79" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpackageautomation.Home_test.verifyHome()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyHome()[pri:0, instance:testpackageautomation.Home_test@fbd1f6]" started-at="2026-05-02T18:21:22 IST" name="verifyHome" finished-at="2026-05-02T18:21:44 IST" duration-ms="21781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHome -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:testpackageautomation.Home_test@fbd1f6]" started-at="2026-05-02T18:21:44 IST" name="aftmthd" finished-at="2026-05-02T18:21:44 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyHome status=SUCCESS method=Home_test.verifyHome()[pri:0, instance:testpackageautomation.Home_test@fbd1f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpackageautomation.Home_test@fbd1f6]" started-at="2026-05-02T18:21:44 IST" name="tearDown" finished-at="2026-05-02T18:21:44 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="reportTeardown()[pri:0, instance:testpackageautomation.Home_test@fbd1f6]" started-at="2026-05-02T18:22:42 IST" name="reportTeardown" finished-at="2026-05-02T18:22:42 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportTeardown -->
+      </class> <!-- testpackageautomation.Home_test -->
+      <class name="testpackageautomation.Search_test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackageautomation.Search_test@2a5c8d3f]" started-at="2026-05-02T18:22:13 IST" name="setup" finished-at="2026-05-02T18:22:17 IST" duration-ms="3871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpackageautomation.Search_test@2a5c8d3f]" started-at="2026-05-02T18:22:17 IST" name="mthd" finished-at="2026-05-02T18:22:17 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpackageautomation.Search_test.searchTest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="searchTest()[pri:0, instance:testpackageautomation.Search_test@2a5c8d3f]" started-at="2026-05-02T18:22:17 IST" name="searchTest" finished-at="2026-05-02T18:22:20 IST" duration-ms="2774" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpackageautomation.Search_test@2a5c8d3f]" started-at="2026-05-02T18:22:20 IST" name="tearDown" finished-at="2026-05-02T18:22:20 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:testpackageautomation.Search_test@2a5c8d3f]" started-at="2026-05-02T18:22:20 IST" name="aftmthd" finished-at="2026-05-02T18:22:20 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchTest status=SUCCESS method=Search_test.searchTest()[pri:0, instance:testpackageautomation.Search_test@2a5c8d3f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+      </class> <!-- testpackageautomation.Search_test -->
+      <class name="testpackageautomation.Login_test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackageautomation.Login_test@3a52dba3]" started-at="2026-05-02T18:22:02 IST" name="setup" finished-at="2026-05-02T18:22:05 IST" duration-ms="3870" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="datadriven()[pri:0, instance:testpackageautomation.Login_test@3a52dba3]" started-at="2026-05-02T18:22:05 IST" name="datadriven" finished-at="2026-05-02T18:22:13 IST" duration-ms="7332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- datadriven -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpackageautomation.Login_test@3a52dba3]" started-at="2026-05-02T18:22:05 IST" name="mthd" finished-at="2026-05-02T18:22:05 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpackageautomation.Login_test.datadriven()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:testpackageautomation.Login_test@3a52dba3]" started-at="2026-05-02T18:22:13 IST" name="aftmthd" finished-at="2026-05-02T18:22:13 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=datadriven status=SUCCESS method=Login_test.datadriven()[pri:0, instance:testpackageautomation.Login_test@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpackageautomation.Login_test@3a52dba3]" started-at="2026-05-02T18:22:13 IST" name="tearDown" finished-at="2026-05-02T18:22:13 IST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testpackageautomation.Login_test -->
+      <class name="testpackageautomation.Product_test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackageautomation.Product_test@752325ad]" started-at="2026-05-02T18:22:20 IST" name="setup" finished-at="2026-05-02T18:22:23 IST" duration-ms="3504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpackageautomation.Product_test@752325ad]" started-at="2026-05-02T18:22:23 IST" name="mthd" finished-at="2026-05-02T18:22:23 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpackageautomation.Product_test.producttest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="producttest()[pri:0, instance:testpackageautomation.Product_test@752325ad]" started-at="2026-05-02T18:22:23 IST" name="producttest" finished-at="2026-05-02T18:22:27 IST" duration-ms="3991" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- producttest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpackageautomation.Product_test@752325ad]" started-at="2026-05-02T18:22:27 IST" name="tearDown" finished-at="2026-05-02T18:22:27 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:testpackageautomation.Product_test@752325ad]" started-at="2026-05-02T18:22:27 IST" name="aftmthd" finished-at="2026-05-02T18:22:27 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=producttest status=SUCCESS method=Product_test.producttest()[pri:0, instance:testpackageautomation.Product_test@752325ad] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+      </class> <!-- testpackageautomation.Product_test -->
+      <class name="testpackageautomation.Registration_test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackageautomation.Registration_test@24aed80c]" started-at="2026-05-02T18:21:44 IST" name="setup" finished-at="2026-05-02T18:21:48 IST" duration-ms="3943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpackageautomation.Registration_test@24aed80c]" started-at="2026-05-02T18:21:48 IST" name="mthd" finished-at="2026-05-02T18:21:48 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpackageautomation.Registration_test.registertest()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="registertest()[pri:0, instance:testpackageautomation.Registration_test@24aed80c]" started-at="2026-05-02T18:21:48 IST" name="registertest" finished-at="2026-05-02T18:22:00 IST" duration-ms="11997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registertest -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:testpackageautomation.Registration_test@24aed80c]" started-at="2026-05-02T18:22:00 IST" name="aftmthd" finished-at="2026-05-02T18:22:00 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=registertest status=SUCCESS method=Registration_test.registertest()[pri:0, instance:testpackageautomation.Registration_test@24aed80c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpackageautomation.Registration_test@24aed80c]" started-at="2026-05-02T18:22:00 IST" name="tearDown" finished-at="2026-05-02T18:22:02 IST" duration-ms="1662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testpackageautomation.Registration_test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
